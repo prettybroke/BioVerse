@@ -1,0 +1,12 @@
+# BioVerse is a single self-contained static HTML page (no framework,
+# no package manager, no dependencies), so there is no build step.
+[build]
+  publish = "."
+  command = ""
+
+# The page is named BioVerse.html rather than index.html, so serve it at
+# the site root (a 200 rewrite keeps the URL as "/").
+[[redirects]]
+  from = "/"
+  to = "/BioVerse.html"
+  status = 200
